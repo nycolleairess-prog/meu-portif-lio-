@@ -1,6 +1,6 @@
 <div align="center">
 
-Mostrar imagem
+https://capsule-render.vercel.app/api?type=waving&color=0:F6C3D4,100:C9B6FF&height=120&section=header&text=Portf%C3%B3lio%20%E2%9C%A6&fontSize=36&fontColor=1A1020&fontAlignY=38
 
 Websites com delicadeza & código.
 
