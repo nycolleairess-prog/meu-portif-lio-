@@ -168,7 +168,7 @@ h2 em{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--blu
 .chip:hover{background:var(--blush);color:var(--bg);transform:translateY(-4px) rotate(-2deg)}
 
 /* contato */
-.contact{text-align:center;padding:180px 5vw 80px;overflow:hidden}
+.contact{text-align:center;padding:180px 5vw 140px;overflow:hidden}
 .contact h2{font-size:clamp(44px,8vw,130px)}
 .contact .mail{display:inline-block;margin-top:50px;font-family:var(--serif);font-style:italic;font-size:clamp(26px,4vw,56px);border-bottom:1px solid var(--blush);padding-bottom:6px;transition:color .3s}
 .contact .mail:hover{color:var(--blush)}
@@ -218,7 +218,6 @@ footer{display:flex;justify-content:space-between;padding:30px 5vw;border-top:1p
     <li><a href="#servicos">Serviços</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>
-  <div class="status"><b></b>disponível para projetos</div>
 </nav>
 
 <header class="hero">
@@ -253,7 +252,6 @@ footer{display:flex;justify-content:space-between;padding:30px 5vw;border-top:1p
   <span class="twinkle" style="top:68%;right:12%;font-size:16px;animation-delay:-1s">✦</span>
   <span class="twinkle" style="top:14%;right:40%;font-size:12px;animation-delay:-2s">✦</span>
 
-  <div class="hero-tag">~/nycolle $ <span class="typed" id="typed"></span><span class="caret">▍</span></div>
   <h1>
     <span class="line"><span>Websites</span></span>
     <span class="line"><span>com <em>delicadeza</em></span></span>
@@ -319,7 +317,7 @@ footer{display:flex;justify-content:space-between;padding:30px 5vw;border-top:1p
       <p><strong style="color:var(--ink);font-weight:400">Site oficial da loja</strong>, criado a partir da identidade da marca: a pedido do cliente, um design limpo e direto, todo nas cores da Rei das Malas (azul-marinho e dourado). Uma vitrine completa com categorias e preços, galeria, avaliações de clientes, mapa da loja física e contato pelo WhatsApp.</p>
       <p>O destaque é o <strong style="color:var(--ink);font-weight:400">montador de kits</strong>: o cliente escolhe as malas, vê o total calculado na hora e finaliza o pedido no WhatsApp com a mensagem pronta.</p>
       <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsivo</span><span>Vercel</span></div>
-      <a href="https://rei-das-malas-salvador.vercel.app/HTML/index.html" target="_blank" rel="noopener" class="btn magnetic"><span>Ver site ao vivo ↗</span></a>
+      <a href="https://rei-das-malas-salvador.vercel.app/HTML/index.html" target="_blank" rel="noopener" class="btn magnetic"><span>Ver site ao vivo &#8599;&#xFE0E;</span></a>
     </div>
   </article>
 
@@ -384,17 +382,13 @@ footer{display:flex;justify-content:space-between;padding:30px 5vw;border-top:1p
   <h2 class="reveal">Vamos criar<br>algo <em>lindo?</em></h2>
   <a href="mailto:nycolleairess@gmail.com" class="mail reveal magnetic">nycolleairess@gmail.com</a>
   <div class="socials reveal">
-    <a href="https://wa.me/5583988261644?text=Oi%2C%20Nycolle!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener" class="btn magnetic"><span>WhatsApp ↗</span></a>
-    <a href="https://www.linkedin.com/in/nycolle-aires-386921319/" target="_blank" rel="noopener" class="btn ghost magnetic"><span>LinkedIn ↗</span></a>
-    <a href="https://github.com/nycolleairess-prog" target="_blank" rel="noopener" class="btn ghost magnetic"><span>GitHub ↗</span></a>
+    <a href="https://wa.me/5583988261644?text=Oi%2C%20Nycolle!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener" class="btn magnetic"><span>WhatsApp &#8599;&#xFE0E;</span></a>
+    <a href="https://www.linkedin.com/in/nycolle-aires-386921319/" target="_blank" rel="noopener" class="btn ghost magnetic"><span>LinkedIn &#8599;&#xFE0E;</span></a>
+    <a href="https://github.com/nycolleairess-prog" target="_blank" rel="noopener" class="btn ghost magnetic"><span>GitHub &#8599;&#xFE0E;</span></a>
   </div>
 </section>
 
-<footer>
-  <span>© 2026 Nycolle Aires</span>
-  <span>feito à mão com código ✦</span>
-  <a href="#">voltar ao topo ↑</a>
-</footer>
+
 
 <script>
 // pétalas da flor cromada
@@ -415,13 +409,6 @@ function start(){
     s.animate([{transform:'translateY(110%)'},{transform:'translateY(0)'}],{duration:1100,delay:300+i*130,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'});
   });
 }
-
-// texto digitando
-const cmds=['npm run sites-lindos','git commit -m "mais delicadeza"','deploy --para-sua-marca'];
-let ci=0,ch=0,del=false;const ty=document.getElementById('typed');
-(function type(){const c=cmds[ci];ty.textContent=c.slice(0,ch);
-  if(!del&&ch<c.length){ch++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1600)}
-  else if(ch>0){ch--;setTimeout(type,35)}else{del=false;ci=(ci+1)%cmds.length;setTimeout(type,300)}})();
 
 // cursor + rastro de brilhos
 const cur=document.getElementById('cursor'),dot=document.getElementById('dot');
